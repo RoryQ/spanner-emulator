@@ -6,7 +6,7 @@ require (
 	cloud.google.com/go/spanner v1.96.2
 	github.com/googleapis/gax-go/v2 v2.27.1
 	google.golang.org/api v0.318.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.85.1
 )
 
 require (
